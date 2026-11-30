@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festa de fim de ano · Netza&amp;CO</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,300;125,500;125,900&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#1436F4;--verde:#7FFB89;--roxo:#7E3AE9;--amarelo:#FAE232;--preto:#000;--gelo:#F9F9F9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--gelo);color:#000;font:16px/1.55 "Segoe UI",Arial,sans-serif;overflow-x:clip}
+.d{font-family:"Aktiv Grotesk Ex","Archivo",sans-serif;font-stretch:125%}
+.hero{position:relative;background:var(--azul);color:#fff;overflow:hidden;padding:clamp(28px,5vw,56px) max(5vw,20px) clamp(36px,5vw,64px)}
+.ill{position:absolute;right:-20px;bottom:0;width:min(46vw,420px);height:auto}
+.in{position:relative;max-width:1000px;margin:0 auto;display:grid;gap:16px}
+.logo{width:200px;height:auto}
+h1{margin:0;text-transform:uppercase;line-height:.92;font-size:clamp(44px,9vw,92px)}
+h1 .lt{display:block;font-weight:300;font-size:.42em}h1 .bk{display:block;font-weight:900}
+.lead{max-width:560px;font-size:17px;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;max-width:620px}
+.facts div{border-top:2px solid var(--verde);padding-top:8px}
+.facts span{display:block;font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--verde)}
+.facts b{display:block;font-weight:900;font-size:19px;text-transform:uppercase;white-space:nowrap}
+.hero a{color:var(--verde);font-weight:700}
+main{max-width:1000px;margin:0 auto;padding:clamp(28px,4vw,48px) max(5vw,20px);display:grid;gap:24px}
+.note{background:var(--verde);padding:16px 20px;font-weight:600;max-width:640px;margin:0}
+form,.done{background:#fff;border:2px solid #000;padding:clamp(20px,4vw,32px);display:grid;gap:20px;max-width:640px}
+h2{margin:0;font-weight:900;font-size:26px;line-height:1;text-transform:uppercase}
+label,.q{font-weight:700;display:block;margin-bottom:6px}
+input[type=text],input[type=email],select,textarea{width:100%;font:16px "Segoe UI",Arial,sans-serif;padding:12px 14px;border:2px solid #000;background:var(--gelo);color:#000;border-radius:0;min-height:48px}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--roxo);outline-offset:2px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{margin:0;font-weight:600;display:flex;align-items:center;gap:10px;border:2px solid #000;padding:12px 16px;min-height:48px;cursor:pointer}
+.opts input{width:20px;height:20px;accent-color:var(--azul)}
+.opts label:has(input:checked){background:var(--azul);color:#fff;border-color:var(--azul)}
+.hide{display:none!important}
+.btn{font-weight:900;font-size:15px;text-transform:uppercase;letter-spacing:.04em;padding:16px 22px;border:0;background:#000;color:#fff;cursor:pointer;justify-self:start;min-height:48px}
+.btn:hover{background:var(--roxo)}.btn:disabled{opacity:.6;cursor:wait}
+.err{color:#b00000;font-weight:700;margin:0}
+.small{font-size:13px;color:#3d3d3d;margin:0}
+.hp{position:absolute;left:-9999px}
+@media(max-width:700px){.ill{opacity:.35;width:70vw}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="ill" viewBox="0 0 300 300" aria-hidden="true">
+    <circle cx="250" cy="52" r="74" fill="#FAE232"/>
+    <path d="M0 238 C70 222 150 230 300 214 L300 300 L0 300 Z" fill="#FAE232" opacity=".9"/>
+    <g stroke="#fff" stroke-width="2" opacity=".55"><line x1="70" y1="150" x2="70" y2="232"/><line x1="290" y1="140" x2="290" y2="220"/><line x1="70" y1="150" x2="290" y2="140"/><line x1="70" y1="176" x2="290" y2="166"/><line x1="92" y1="149" x2="92" y2="175"/><line x1="114" y1="148" x2="114" y2="174"/><line x1="136" y1="147" x2="136" y2="173"/><line x1="158" y1="146" x2="158" y2="172"/><line x1="180" y1="145" x2="180" y2="171"/><line x1="202" y1="144" x2="202" y2="170"/><line x1="224" y1="143" x2="224" y2="169"/><line x1="246" y1="142" x2="246" y2="168"/><line x1="268" y1="141" x2="268" y2="167"/></g>
+    <g transform="translate(168 150) rotate(-28)"><rect x="-12" y="52" width="24" height="70" fill="#000"/><ellipse rx="52" ry="64" fill="#7FFB89"/><g fill="#1436F4"><circle cx="-18" cy="-30" r="4.2"/><circle cx="0" cy="-30" r="4.2"/><circle cx="18" cy="-30" r="4.2"/><circle cx="-18" cy="-12" r="4.2"/><circle cx="0" cy="-12" r="4.2"/><circle cx="18" cy="-12" r="4.2"/><circle cx="-18" cy="6" r="4.2"/><circle cx="0" cy="6" r="4.2"/><circle cx="18" cy="6" r="4.2"/><circle cx="-18" cy="24" r="4.2"/><circle cx="0" cy="24" r="4.2"/><circle cx="18" cy="24" r="4.2"/><circle cx="0" cy="42" r="4.2"/><circle cx="0" cy="-48" r="4.2"/><circle cx="-36" cy="-12" r="4.2"/><circle cx="36" cy="-12" r="4.2"/><circle cx="-36" cy="6" r="4.2"/><circle cx="36" cy="6" r="4.2"/></g></g>
+    <circle cx="92" cy="96" r="20" fill="#FAE232"/><path d="M76 84 C88 92 88 102 78 110 M108 82 C96 90 96 102 106 110" fill="none" stroke="#fff" stroke-width="2.5"/>
+  </svg>
+  <div class="in">
+    <img class="logo" src="img/logo-neg-verde.png" alt="Netza&amp;CO">
+    <h1 class="d"><span class="lt">Fim de ano,</span><span class="bk">pé na areia.</span></h1>
+    <p class="lead">Almoço de conexão na <strong>Casa Praia</strong>: tempo para relaxar, descontrair e jogar um vôlei ou um beach tennis com o time. <a href="https://www.instagram.com/casapraia_sandsports/" target="_blank" rel="noopener">@casapraia_sandsports</a></p>
+    <div class="facts d">
+      <div><span>Segunda-feira</span><b>21.12</b></div>
+      <div><span>Horário</span><b>13h às 17h</b></div>
+      <div><span>Confirme até</span><b>04.12</b></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <p class="note">Separe uma roupa confortável e o protetor solar para o nosso almoço.</p>
+
+  <form id="form" novalidate>
+    <h2 class="d">Confirme sua presença</h2>
+    <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div><label for="nome">Nome completo</label><input id="nome" name="nome" type="text" autocomplete="name" required></div>
+    <div><label for="unidade">Unidade de negócio</label>
+      <select id="unidade" name="unidade" required>
+        <option value="">Selecione</option>
+        <option>Netza&amp;CO (corporativo)</option><option>Netza.ag</option><option>YBY</option><option>Moky</option><option>Let'z Content</option><option>Matchmakers</option><option>Yalla</option><option>Circulando</option><option>MKT Educação</option><option>B2L</option><option>Ayra One</option><option>Outra</option>
+      </select>
+    </div>
+    <div><span class="q" id="q-pres">Você vai à festa?</span>
+      <div class="opts" role="radiogroup" aria-labelledby="q-pres">
+        <label><input type="radio" name="presenca" value="Sim"> Sim, vou!</label>
+        <label><input type="radio" name="presenca" value="Não"> Não poderei ir</label>
+      </div>
+    </div>
+    <div class="hide" id="b-rest"><span class="q" id="q-rest">Você tem alguma restrição alimentar?</span>
+      <div class="opts" role="radiogroup" aria-labelledby="q-rest">
+        <label><input type="radio" name="restricao" value="Sim"> Sim</label>
+        <label><input type="radio" name="restricao" value="Não"> Não</label>
+      </div>
+    </div>
+    <div class="hide" id="b-qual"><label for="qual">Qual?</label><textarea id="qual" name="qual" placeholder="Ex.: vegetariana, intolerância à lactose, alergia a frutos do mar"></textarea></div>
+    <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="err hide" id="err" role="alert"></p>
+    <button class="btn d" type="submit" id="send">Enviar resposta</button>
+    <p class="small">Respondeu errado? Envie de novo com o mesmo e-mail: a resposta mais recente vale.</p>
+  </form>
+
+  <section class="done hide" id="done" aria-live="polite">
+    <h2 class="d" id="done-t">Presença confirmada!</h2>
+    <p id="done-p" style="margin:0"></p>
+    <button class="btn d" type="button" id="again">Enviar outra resposta</button>
+  </section>
+</main>
+
+<script>
+{
+  // ▼▼▼ COLE AQUI a URL do App da Web (termina em /exec) ▼▼▼
+  const SCRIPT_URL = 'COLE_AQUI_A_URL_DO_APPS_SCRIPT';
+  const PRAZO = new Date('2026-12-05T00:00:00-03:00');
+
+  const $ = id => document.getElementById(id);
+  const form = $('form'), err = $('err');
+  const val = n => (form.querySelector(`input[name=${n}]:checked`) || {}).value || '';
+  const sync = () => {
+    const vai = val('presenca') === 'Sim';
+    $('b-rest').classList.toggle('hide', !vai);
+    $('b-qual').classList.toggle('hide', !(vai && val('restricao') === 'Sim'));
+  };
+  form.addEventListener('change', sync);
+  const fail = msg => { err.textContent = msg; err.classList.remove('hide'); };
+
+  if (new Date() >= PRAZO) {
+    form.innerHTML = '<h2 class="d">Confirmações encerradas</h2><p style="margin:0">O prazo para confirmar presença terminou em 04/12. Fale com o RH se precisar de ajuda.</p>';
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); err.classList.add('hide');
+    if (form.site && form.site.value) return;
+    const d = {
+      email: $('email').value.trim(), nome: $('nome').value.trim(), unidade: $('unidade').value,
+      presenca: val('presenca'), restricao: '', qual: ''
+    };
+    if (d.presenca === 'Sim') { d.restricao = val('restricao'); if (d.restricao === 'Sim') d.qual = $('qual').value.trim(); }
+    const miss = [];
+    if (!/^\S+@\S+\.\S+$/.test(d.email)) miss.push('um e-mail válido');
+    if (d.nome.split(/\s+/).length < 2) miss.push('seu nome completo');
+    if (!d.unidade) miss.push('sua unidade');
+    if (!d.presenca) miss.push('se você vai');
+    if (d.presenca === 'Sim' && !d.restricao) miss.push('se tem restrição alimentar');
+    if (d.restricao === 'Sim' && !d.qual) miss.push('qual é a restrição');
+    if (miss.length) return fail('Falta informar: ' + miss.join(', ') + '.');
+    if (!SCRIPT_URL.startsWith('https://script.google.com/')) return fail('Formulário ainda não configurado. Avise o RH.');
+
+    const b = $('send'); b.disabled = true; b.textContent = 'Enviando…';
+    try {
+      const r = await fetch(SCRIPT_URL, { method: 'POST', body: new URLSearchParams(d) });
+      const j = await r.json();
+      if (!j.ok) throw new Error(j.error || 'erro');
+      form.classList.add('hide'); $('done').classList.remove('hide');
+      const primeiro = d.nome.split(' ')[0];
+      if (d.presenca === 'Sim') { $('done-t').textContent = 'Presença confirmada!'; $('done-p').textContent = `Obrigado, ${primeiro}! Nos vemos dia 21/12, às 13h, na Casa Praia. Não esqueça o protetor solar.`; }
+      else { $('done-t').textContent = 'Resposta registrada'; $('done-p').textContent = `Obrigado por avisar, ${primeiro}. Vamos sentir sua falta!`; }
+    } catch (x) {
+      fail(x.message === 'encerrado' ? 'O prazo para confirmar presença terminou.' : 'Não deu para enviar agora. Confira sua conexão e tente de novo.');
+    }
+    b.disabled = false; b.textContent = 'Enviar resposta';
+  });
+
+  $('again').addEventListener('click', () => { $('done').classList.add('hide'); form.classList.remove('hide'); });
+}
+</script>
+</body>
+</html>
