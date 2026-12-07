@@ -109,7 +109,9 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid v
 {
   // ▼▼▼ COLE AQUI a URL do App da Web (termina em /exec) ▼▼▼
   const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwUIExNd4-fpRfvPD_YGYB5O7rvizrZZxR5AZF0HBEX09BdAZ8mw8l_YUjIC5gIFtUA/exec';
-  const PRAZO = new Date('2026-12-05T00:00:00-03:00');
+  const PRAZO = new Date('2026-12-05T00:00:00-03:00'); → '2026-12-11T00:00:00-03:00'
+<b>04.12</b> → <b>10.12</b>
+"terminou em 04/12" → "terminou em 10/12"
 
   const $ = id => document.getElementById(id);
   const form = $('form'), err = $('err');
