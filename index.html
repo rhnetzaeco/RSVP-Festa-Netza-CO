@@ -61,7 +61,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid v
     <div class="facts d">
       <div><span>Segunda-feira</span><b>21.12</b></div>
       <div><span>Horário</span><b>13h às 17h</b></div>
-      <div><span>Confirme até</span><b>04.12</b></div>
+      <div><span>Confirme até</span><b>10.12</b></div>
     </div>
   </div>
 </header>
@@ -109,9 +109,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid v
 {
   // ▼▼▼ COLE AQUI a URL do App da Web (termina em /exec) ▼▼▼
   const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwUIExNd4-fpRfvPD_YGYB5O7rvizrZZxR5AZF0HBEX09BdAZ8mw8l_YUjIC5gIFtUA/exec';
-  const PRAZO = new Date('2026-12-05T00:00:00-03:00'); → '2026-12-11T00:00:00-03:00'
-<b>04.12</b> → <b>10.12</b>
-"terminou em 04/12" → "terminou em 10/12"
+  const PRAZO = new Date('2026-12-11T00:00:00-03:00');
 
   const $ = id => document.getElementById(id);
   const form = $('form'), err = $('err');
@@ -125,7 +123,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid v
   const fail = msg => { err.textContent = msg; err.classList.remove('hide'); };
 
   if (new Date() >= PRAZO) {
-    form.innerHTML = '<h2 class="d">Confirmações encerradas</h2><p style="margin:0">O prazo para confirmar presença terminou em 04/12. Fale com o RH se precisar de ajuda.</p>';
+    form.innerHTML = '<h2 class="d">Confirmações encerradas</h2><p style="margin:0">O prazo para confirmar presença terminou em 10/12. Fale com o RH se precisar de ajuda.</p>';
   }
 
   form.addEventListener('submit', async e => {
